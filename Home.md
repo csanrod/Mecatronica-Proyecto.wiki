@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://github.com/csanrod/Mecatronica-Proyecto/blob/main/res/beertitle.png" alt="Real drone" width="1000"/>
+<img src="https://github.com/csanrod/Mecatronica-Proyecto/blob/main/res/beertitle.png" alt="BeerBot" width="1000"/>
 </p>
 
 # Elección del proyecto
@@ -16,7 +16,10 @@ De modo que, con el propósito de dar variedad y diversidad a los proyectos, nos
 Sigan conectados para no perderse las novedades!
 
 # Boceto
-ToDo...
+Lo primero que quisimos hacer, al haber decidido el poyecto en el que íbamos a trabajar, fue dibujar un pequeño boceto, para así poder concretar, más o menos, que sensores y actuadores íbamos a necesitar; y como los íbamos a tener que utilizar. Más adelante, haremos bocetos de mayor calidad y precisión, pero nuestra primera visión de este proyecto es la siguiente:
+<p align="center">
+<img src="https://github.com/csanrod/Mecatronica-Proyecto/blob/c87b71e2749fba13ceba9cf3a3b5d318ef1088f8/res/bocetos.png" alt="boceto 1" width="500"/>
+</p>
 
 ## Sensores y actuadores
 Tras diseñar la estructura, lo siguiente era decidir que elementos iba a llevar nuestro sistema, con la filosofía detras de simplificar al máximo lo necesario.
