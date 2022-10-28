@@ -25,7 +25,8 @@ En la siguiente imagen podemos apreciar un boceto de nuestra primera idea. El fu
 Contamos con una base sobre la que se soporta todo. A la derecha disponemos de la botella encajada en un soporte. Éste se conecta a un servo que permitirá girar. La botella asciende a través de una articulación lineal de tipo tornillo hasta que el eje del servo coincide con el eje de la articulación rotatoria, aprisionando la botella. 
 A la izquierda de la imagen tenemos otro soporte para el vaso. La idea es ponerle un servo para permitir inclinarlo. Todo está montado sobre una báscula. Cuando el vaso se llene y tenga un determinado peso, el servo de la botella la girará para colocarla de nuevo verticalmente.
 <p align="center">
-![](https://github.com/csanrod/Mecatronica-Proyecto/blob/main/res/boceto_proyecto.png)
+<img src="https://github.com/csanrod/Mecatronica-Proyecto/blob/main/res/boceto_proyecto.png" alt="boceto 2" 
+
 width="500"/>
 </p>
 ## Sensores y actuadores
