@@ -26,7 +26,6 @@ Contamos con una base sobre la que se soporta todo. A la derecha disponemos de l
 A la izquierda de la imagen tenemos otro soporte para el vaso. La idea es ponerle un servo para permitir inclinarlo. Todo está montado sobre una báscula. Cuando el vaso se llene y tenga un determinado peso, el servo de la botella la girará para colocarla de nuevo verticalmente.
 <p align="center">
 <img src="https://github.com/csanrod/Mecatronica-Proyecto/blob/main/res/boceto_proyecto.png" alt="boceto 2" 
-
 width="500"/>
 </p>
 ## Sensores y actuadores
