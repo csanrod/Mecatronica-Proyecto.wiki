@@ -21,6 +21,13 @@ Lo primero que quisimos hacer, al haber decidido el poyecto en el que íbamos a 
 <img src="https://github.com/csanrod/Mecatronica-Proyecto/blob/c87b71e2749fba13ceba9cf3a3b5d318ef1088f8/res/bocetos.png" alt="boceto 1" width="500"/>
 </p>
 
+En la siguiente imagen podemos apreciar un boceto de nuestra primera idea. El funcionamiento es el siguiente:  
+Contamos con una base sobre la que se soporta todo. A la derecha disponemos de la botella encajada en un soporte. Éste se conecta a un servo que permitirá girar. La botella asciende a través de una articulación lineal de tipo tornillo hasta que el eje del servo coincide con el eje de la articulación rotatoria, aprisionando la botella. 
+A la izquierda de la imagen tenemos otro soporte para el vaso. La idea es ponerle un servo para permitir inclinarlo. Todo está montado sobre una báscula. Cuando el vaso se llene y tenga un determinado peso, el servo de la botella la girará para colocarla de nuevo verticalmente.
+<p align="center">
+![](https://github.com/csanrod/Mecatronica-Proyecto/blob/main/res/boceto_proyecto.png)
+width="500"/>
+</p>
 ## Sensores y actuadores
 Tras diseñar la estructura, lo siguiente era decidir que elementos iba a llevar nuestro sistema, con la filosofía detras de simplificar al máximo lo necesario.
 
