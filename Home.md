@@ -34,7 +34,7 @@ Tras diseñar la estructura, lo siguiente era decidir que elementos iba a llevar
 
 Por ello, estimamos que ibamos a necesitar un **[sensor para medir el peso]()**, para controlar el llenado. Y el otro lado, estimamos que debiamos usar dos tipos de motores, un **[motor DC]()** para los desplazamientos y varios **[servomotores](https://github.com/csanrod/Mecatronica-2022-2023/wiki/Bit%C3%A1cora#servomotores)** para los giros.
 
-## Proceso de construcción
+# Proceso de construcción
 Lo primero que hicimos fue llevar a diseño 3D los bocetos planteados, entre los cuales se encuentran los **[soportes para los servos y los ejes](https://github.com/csanrod/Mecatronica-2022-2023/wiki/Bit%C3%A1cora#dise%C3%B1os)**, el **[recipiente para la botella]()** y para el **[vaso]()**.
 
 Estimamos que, para la primera aproximación, no ibamos a usar más que servomotores, poniendo la botella ya a la altura deseada y sin usar la báscula, es decir, controlariamos el sistema por tiempo. La idea es tener algo funcional, y mejorarlo si hay margen de tiempo.
