@@ -46,8 +46,17 @@ En la primera impresión, sacamos el soporte del servomotor para la botella y vi
 - Los tornillos encajaban correctamente.
 
 <p align="center">
-<img src="https://github.com/csanrod/Mecatronica-Proyecto/blob/main/res/boceto_proyecto.png" alt="boceto 2" 
+<img src="https://github.com/csanrod/Mecatronica-Proyecto/blob/main/res/soporte_servo_fallos.jpg" alt="Fallos en el soporte del servo" 
 width="500"/>
 </p>
 
 Lo bueno, es que vimos que el tamaño era adecuado para el soporte del servomotor del vaso, a si que solo debíamos adaptar los huecos al otro servo.
+
+En cuanto al soporte del vaso tuvimos los siguientes problemas:
+- Diametro con poca holgura.
+- Eje demasiado fino, poco resistente al peso.
+
+<p align="center">
+<img src="https://github.com/csanrod/Mecatronica-Proyecto/blob/main/res/soporte_servo_vaso.jpg" alt="Fallos en el soporte del vaso" 
+width="500"/>
+</p>
