@@ -44,3 +44,10 @@ En la primera impresión, sacamos el soporte del servomotor para la botella y vi
 - El hueco es demasiado justo, había que holgarlo más.
 - Había que hacer un hueco para los cables de uno de los servos.
 - Los tornillos encajaban correctamente.
+
+<p align="center">
+<img src="https://github.com/csanrod/Mecatronica-Proyecto/blob/main/res/boceto_proyecto.png" alt="boceto 2" 
+width="500"/>
+</p>
+
+Lo bueno, es que vimos que el tamaño era adecuado para el soporte del servomotor del vaso, a si que solo debíamos adaptar los huecos al otro servo.
