@@ -60,7 +60,7 @@ En cuanto al soporte del vaso tuvimos los siguientes problemas:
 <img src="https://github.com/csanrod/Mecatronica-Proyecto/blob/main/res/soporte_vaso_fallos.jpg" alt="Fallos en el soporte del vaso" 
 width="300"/>
 </p>
-Para solventarlos, no quedó otra opción que imprimir otra pieza.
+Para solventarlos, no quedó otra opción que imprimir otra pieza.  
 ## Soporte servo botella
 Cuando diseñamos esta pieza, calculamos mal la altura a la que el botellín debería estar para que pudiera echar la cerveza correctamente.
 <p align="center">
