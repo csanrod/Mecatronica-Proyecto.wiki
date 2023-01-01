@@ -84,3 +84,31 @@ La solución fue replicar la idea detrás del mecanismo del vaso, poniendo 2 pun
 - [Base del soporte del eje de la botella (PONER LINK!!)]()
 - [Soporte del eje redimensionado](https://github.com/csanrod/Mecatronica-2022-2023/wiki/Bit%C3%A1cora#2-dise%C3%B1os)
 
+# Código
+En cuanto al código, aquí se mostrará un breve resumen, [toda la información detallada aquí](https://github.com/csanrod/Mecatronica-2022-2023/wiki/Bit%C3%A1cora#3-explicaci%C3%B3n-del-c%C3%B3digo).
+
+En la versión final, se empleó la siguiente máquina de estados:
+
+<p align="center">
+<img src="https://github.com/csanrod/Mecatronica-2022-2023/blob/main/res/state_machine.png" alt="State Machine" width="700"/>
+</p>
+
+Donde, tras comenzar la secuencia acciones pulsando un botón de inicio, se distinguen los siguientes estados:
+
+- Inclinación del vaso hacia la posición de servir.
+- Inclinación de la botella a su correspondiente posición de servir.
+- Estado sirviendo.
+- Estado de retorno.
+
+La posición de los servos se controlan con la función **millis()** para evitar bloqueos y poder extender la funcionalidad, como por ejemplo con la barra de progreso de leds, que se encienden progresivamente durante el estado sirviendo.
+
+Por último, dispone de una interrupción ISR para activar un mecanismo de seguridad en el cual, retorna todo a su posición inicial a la máxima velocidad posible y enciende un led rojo de advertencia. Para reactivar el mecanismo, debe realizarse un reset.
+
+# Resultado final y conclusiones
+Finalmente quedó algo así:
+
+... VIDEO DEMOSTRACION ...
+
+Gracias a este proyecto, hemos podido adentrarnos en lo que es el proceso de llevar una idea a la realidad, con toda su complejidad. Por nuestro lado decir, que hemos disfrutado con todo el proceso y podemos decir que ha habido un aprendizaje claro con respecto a todo el desarrollo.
+
+Esperamos que les guste el proyecto y gracias!
