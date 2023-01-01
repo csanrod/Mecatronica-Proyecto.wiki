@@ -70,3 +70,17 @@ Cuando diseñamos esta pieza, calculamos mal la altura a la que el botellín deb
 width="300"/>
 </p>
 A consecuencia de ello tuvimos que diseñar una base en la que colocar dicho soporte del servo. Así, quedaría a la altura adecuada para verter el preciado contenido del botellín.
+
+## Temblores
+Ya en las últimas partes del montaje, vimos que el diseño conjunto del mecanismo para la botella, sufría ciertos temblores durante parte de su desempeño. Creímos que era una cuestión de **distribución de la carga**, que en parte se complicaba al trabajar con elementos líquidos.
+
+<p align="center">
+<img src="https://github.com/csanrod/Mecatronica-Proyecto/blob/main/res/temblor_botella.gif" alt="temblor gif" width="500"/>
+</p>
+
+La solución fue replicar la idea detrás del mecanismo del vaso, poniendo 2 puntos de apoyo al eje para reducir la tensión. De modo que imprimimos 3 piezas más:
+
+- [Recubrimiento de la base](https://github.com/csanrod/Mecatronica-2022-2023/wiki/Bit%C3%A1cora#re-visitando-el-dise%C3%B1o-tras-pruebas-en-real)
+- [Base del soporte del eje de la botella (PONER LINK!!)]()
+- [Soporte del eje redimensionado](https://github.com/csanrod/Mecatronica-2022-2023/wiki/Bit%C3%A1cora#2-dise%C3%B1os)
+
