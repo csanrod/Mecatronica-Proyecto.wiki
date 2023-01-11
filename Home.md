@@ -81,7 +81,7 @@ Ya en las últimas partes del montaje, vimos que el diseño conjunto del mecanis
 La solución fue replicar la idea detrás del mecanismo del vaso, poniendo 2 puntos de apoyo al eje para reducir la tensión. De modo que imprimimos 3 piezas más:
 
 - [Recubrimiento de la base](https://github.com/csanrod/Mecatronica-2022-2023/wiki/Bit%C3%A1cora#re-visitando-el-dise%C3%B1o-tras-pruebas-en-real)
-- [Base del soporte del eje de la botella (PONER LINK!!)]()
+- [Base del soporte del eje de la botella](https://github.com/ciglesias1995/Mecatronica-2022-2023/wiki/Bit%C3%A1cora-proyecto#base-para-soporte-de-la-botella)
 - [Soporte del eje redimensionado](https://github.com/csanrod/Mecatronica-2022-2023/wiki/Bit%C3%A1cora#2-dise%C3%B1os)
 
 # Código
