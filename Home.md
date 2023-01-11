@@ -35,7 +35,7 @@ Tras diseñar la estructura, lo siguiente era decidir que elementos iba a llevar
 Por ello, estimamos que ibamos a necesitar un **[sensor para medir el peso]()**, para controlar el llenado. Y el otro lado, estimamos que debiamos usar dos tipos de motores, un **[motor DC]()** para los desplazamientos y varios **[servomotores](https://github.com/csanrod/Mecatronica-2022-2023/wiki/Bit%C3%A1cora#servomotores)** para los giros.
 
 # Proceso de construcción
-Lo primero que hicimos fue llevar a diseño 3D los bocetos planteados, entre los cuales se encuentran los **[soportes para los servos y los ejes](https://github.com/csanrod/Mecatronica-2022-2023/wiki/Bit%C3%A1cora#dise%C3%B1os)**, el **[recipiente para la botella](https://github.com/ciglesias1995/Mecatronica-2022-2023/wiki/Bit%C3%A1cora-proyecto#dise%C3%B1o-botella)** y para el **[vaso]()**.
+Lo primero que hicimos fue llevar a diseño 3D los bocetos planteados, entre los cuales se encuentran los **[soportes para los servos y los ejes](https://github.com/csanrod/Mecatronica-2022-2023/wiki/Bit%C3%A1cora#dise%C3%B1os)**, el **[recipiente para la botella](https://github.com/ciglesias1995/Mecatronica-2022-2023/wiki/Bit%C3%A1cora-proyecto#dise%C3%B1o-botella)** y para el **[vaso](https://github.com/benjapm/Mecatronica-2022-2023/wiki/Proyecto-Beerbot_Different-Approaches#soporte-del-vaso)**.
 
 Estimamos que, para la primera aproximación, no ibamos a usar más que servomotores, poniendo la botella ya a la altura deseada y sin usar la báscula, es decir, controlariamos el sistema por tiempo. La idea es tener algo funcional, y mejorarlo si hay margen de tiempo.
 
@@ -105,9 +105,14 @@ La posición de los servos se controlan con la función **millis()** para evitar
 Por último, dispone de una interrupción ISR para activar un mecanismo de seguridad en el cual, retorna todo a su posición inicial a la máxima velocidad posible y enciende un led rojo de advertencia. Para reactivar el mecanismo, debe realizarse un reset.
 
 # Resultado final y conclusiones
+Esta es la presentación que hicimos de este nuestro proyecto:
+
+https://docs.google.com/presentation/d/166GbYDMJtRUgCbBORDg7XjRUan_iUuDQkvKNrUIEOT0/edit?usp=sharing 
+
 Finalmente quedó algo así:
 
 ... VIDEO DEMOSTRACION ...
+https://www.youtube.com/watch?v=_Cswnibxjhg&ab_channel=BenjaPM
 
 Gracias a este proyecto, hemos podido adentrarnos en lo que es el proceso de llevar una idea a la realidad, con toda su complejidad. Por nuestro lado decir, que hemos disfrutado con todo el proceso y podemos decir que ha habido un aprendizaje claro con respecto a todo el desarrollo.
 
