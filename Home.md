@@ -111,9 +111,12 @@ https://docs.google.com/presentation/d/166GbYDMJtRUgCbBORDg7XjRUan_iUuDQkvKNrUIE
 
 Finalmente quedó algo así:
 
-... VIDEO DEMOSTRACION ...
+**... VIDEO DEMOSTRACION ...**
+
 https://www.youtube.com/watch?v=_Cswnibxjhg&ab_channel=BenjaPM
+
+**..........................**
 
 Gracias a este proyecto, hemos podido adentrarnos en lo que es el proceso de llevar una idea a la realidad, con toda su complejidad. Por nuestro lado decir, que hemos disfrutado con todo el proceso y podemos decir que ha habido un aprendizaje claro con respecto a todo el desarrollo.
 
-Esperamos que les guste el proyecto y gracias!
+¡Esperamos que les guste el proyecto y gracias!
